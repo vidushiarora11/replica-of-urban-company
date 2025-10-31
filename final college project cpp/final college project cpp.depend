@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1704215918 source:c:\users\hp\onedrive\desktop\final college project cpp\main.cpp
+	<iostream>
+	<fstream>
+
